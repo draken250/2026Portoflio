@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thierry Gusenga</title>
-<meta name="description" content="Thierry Gusenga — designer & developer working in brand and product.">
+<meta name="description" content="Thierry Gusenga, designer and engineer in Kigali working in brand and product.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -12,60 +12,129 @@
 </head>
 <body>
 <nav class="nav" aria-label="Main">
-  <a href="#" class="active">Home</a>
-  <a href="#explorations">Playground</a>
+  <a href="#top" class="active">Home</a>
+  <a href="#side">Playground</a>
   <a href="#work">Work</a>
-  <a href="#writing">Writing</a>
+  <a href="#cases">Writing</a>
   <a href="#about">About</a>
 </nav>
 
-<main class="page">
+<main class="page" id="top">
   <section class="row hero">
-    <div class="logo" aria-hidden="true">GT</div>
+    <span class="logo"><img src="logo.png" alt="" onerror="this.remove()"><b aria-hidden="true">TG</b></span>
     <h1>Hello, I'm Thierry.<br>
-      <span>I'm a <em>designer</em> working in brand &amp; product.</span></h1>
+      <span>I'm <span class="role" aria-live="off">a <em>developer</em></span>,<br>working wherever the work needs me.</span></h1>
     <div class="cta">
       <a class="btn" href="mailto:gusenga.thierry@tekaccess.rw">Let's chat</a>
-      <p>Available for Freelance<br><small>From Q1, 2027</small></p>
+      <p>Open for new projects<br><small>Kigali, Rwanda</small></p>
     </div>
   </section>
 
   <section class="row">
     <h2>At a Glance</h2>
     <div class="stats">
-      <div><strong>5+</strong><span>Years of Experience</span></div>
-      <div><strong>30+</strong><span>Clients Across Industries</span></div>
-      <div><strong>1</strong><span>Coffee Habit</span></div>
+      <div><strong>7+</strong><span>Products Shipped</span></div>
+      <div><strong>20</strong><span>ERP Modules in Production</span></div>
+      <div><strong>25+</strong><span>Daily Users on My Systems</span></div>
     </div>
   </section>
 
   <section class="row" id="work">
     <h2>Recent Work</h2>
     <div class="grid">
-      <a class="card" href="#"><div class="thumb" style="--c1:#0d3b45;--c2:#1f6f7a">ITK Group</div><b>ITK Group</b><span>Brand / Product</span></a>
-      <a class="card" href="#"><div class="thumb" style="--c1:#111;--c2:#333">TekAccess</div><b>TekAccess</b><span>Brand / Product</span></a>
-      <a class="card" href="#"><div class="thumb" style="--c1:#cfc8bf;--c2:#8a8178">Project Three</div><b>Project Three</b><span>Brand / Product</span></a>
+      <a class="card" href="#kromaos"><div class="thumb"><img src="work/kromaos.jpg" alt="KromaOS landing page" loading="lazy"></div><b>KromaOS</b><span>Brand / Product</span></a>
+      <a class="card" href="#docugate"><div class="thumb"><img src="work/docugate.jpg" alt="DocuGate landing page" loading="lazy"></div><b>DocuGate</b><span>Product / Platform</span></a>
+      <a class="card" href="#bravoda"><div class="thumb"><img src="work/bravoda.jpg" alt="Bravoda landing page" loading="lazy"></div><b>Bravoda</b><span>Brand / Product</span></a>
+      <a class="card" href="#purge"><div class="thumb"><img src="work/purge.jpg" alt="Purge desktop app" loading="lazy"></div><b>Purge</b><span>Product / Desktop</span></a>
+      <a class="card" href="#applyonce"><div class="thumb"><img src="work/applyonce.jpg" alt="ApplyOnce landing page" loading="lazy"></div><b>ApplyOnce</b><span>Brand / Product</span></a>
+      <a class="card partner" href="mailto:gusenga.thierry@tekaccess.rw?subject=Project%20inquiry"><div class="thumb"><span>+</span></div><b>Your project goes here</b><span>Let's build it together</span></a>
     </div>
   </section>
 
-  <section class="row" id="explorations">
+  <section class="row" id="side">
     <h2>Explorations &amp; Side Projects</h2>
     <div class="grid">
-      <a class="card" href="#"><div class="thumb" style="--c1:#e94f37;--c2:#f6c445">Type study</div><b>Type Study</b><span>Exploration</span></a>
-      <a class="card" href="#"><div class="thumb" style="--c1:#3b2d6b;--c2:#7c5cd6">Motion</div><b>Motion Tests</b><span>Exploration</span></a>
-      <a class="card" href="#"><div class="thumb" style="--c1:#d9d4cc;--c2:#b0a89d">Posters</div><b>Posters</b><span>Side Project</span></a>
+      <a class="card" href="https://nys-campus.vercel.app/" target="_blank" rel="noopener"><div class="thumb"><img src="work/nys.jpg" alt="NYS Campus" loading="lazy"></div><b>NYS Campus</b><span>Learning portal</span></a>
+      <a class="card" href="https://appgrade.vercel.app/" target="_blank" rel="noopener"><div class="thumb"><img src="work/appgrade.jpg" alt="Appgrade" loading="lazy"></div><b>Appgrade</b><span>Showcase platform</span></a>
+      <a class="card" href="https://contractify-chi.vercel.app/" target="_blank" rel="noopener"><div class="thumb"><img src="work/contractify.jpg" alt="Contractify" loading="lazy"></div><b>Contractify</b><span>AI contract scanner</span></a>
     </div>
+  </section>
+
+  <section class="row" id="cases">
+    <h2>Case Studies</h2>
+
+    <article class="case" id="kromaos">
+      <img src="work/kromaos.jpg" alt="KromaOS landing page" loading="lazy">
+      <div class="case-head"><h3>KromaOS</h3><a href="https://kromaos.app" target="_blank" rel="noopener">Visit site â†—</a></div>
+      <dl class="meta"><div><dt>Role</dt><dd>Brand, design &amp; build</dd></div><div><dt>Type</dt><dd>ERP</dd></div><div><dt>Stack</dt><dd>React, Tailwind, Workers</dd></div></dl>
+      <p><b>Problem.</b> Growing businesses run sales, procurement, finance and HR across spreadsheets and chat threads that never agree.</p>
+      <p><b>What I did.</b> Designed the brand and built one system with a workspace per department: pipelines, tables, boards and charts on shared components, plus a command palette to jump between departments.</p>
+      <p><b>Result.</b> The ERP behind a multi-company group, in production across four branches.</p>
+    </article>
+
+    <article class="case" id="docugate">
+      <img src="work/docugate.jpg" alt="DocuGate landing page" loading="lazy">
+      <div class="case-head"><h3>DocuGate</h3><a href="https://trydocugate.site" target="_blank" rel="noopener">Visit site â†—</a></div>
+      <dl class="meta"><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Type</dt><dd>Docs platform</dd></div><div><dt>Stack</dt><dd>React, Hono, Better Auth</dd></div></dl>
+      <p><b>Problem.</b> Teams already write docs as markdown in their repos, but publishing them privately means a CMS migration or a paid docs tool.</p>
+      <p><b>What I did.</b> Designed and built a platform that publishes docs on every push and decides who reads each page: your team, your customers or their AI agents. It reads markdown straight from GitHub and ships with a CLI.</p>
+      <p><b>Result.</b> "Docs that know who's reading": a clean product with a live dashboard, part of ITK Alliance Group.</p>
+    </article>
+
+    <article class="case" id="bravoda">
+      <img src="work/bravoda.jpg" alt="Bravoda landing page" loading="lazy">
+      <div class="case-head"><h3>Bravoda</h3><a href="https://bravoda.vercel.app/" target="_blank" rel="noopener">Visit site â†—</a></div>
+      <dl class="meta"><div><dt>Role</dt><dd>Brand &amp; product design</dd></div><div><dt>Type</dt><dd>Student network</dd></div><div><dt>Focus</dt><dd>Identity, landing</dd></div></dl>
+      <p><b>Problem.</b> Students with ideas have nowhere to find co-founders, clubs and first gigs in one place.</p>
+      <p><b>What I did.</b> Built the identity and landing page: a condensed serif headline, one green accent on a dark field, and a photo grid of real campus moments that does the selling.</p>
+      <p><b>Result.</b> A launch page with a username claim flow that makes signing up feel like reserving something.</p>
+    </article>
+
+    <article class="case" id="purge">
+      <img src="work/purge.jpg" alt="Purge desktop app" loading="lazy">
+      <div class="case-head"><h3>Purge</h3><a href="https://purge-app.vercel.app/" target="_blank" rel="noopener">Visit site â†—</a></div>
+      <dl class="meta"><div><dt>Role</dt><dd>Design &amp; engineering</dd></div><div><dt>Type</dt><dd>Windows utility</dd></div><div><dt>Focus</dt><dd>Clarity, trust</dd></div></dl>
+      <p><b>Problem.</b> Disk cleaners either hide what they delete or bury you in jargon, so people don't trust them.</p>
+      <p><b>What I did.</b> Designed a desktop app that explains every cache in plain words, sorts items into "Safe to Clean" and "Check First", and shows recoverable space before anything is touched.</p>
+      <p><b>Result.</b> A native-feeling Windows app where the safe path is one button.</p>
+    </article>
+
+    <article class="case" id="applyonce">
+      <img src="work/applyonce.jpg" alt="ApplyOnce landing page" loading="lazy">
+      <div class="case-head"><h3>ApplyOnce</h3><a href="https://applyonce.vercel.app/" target="_blank" rel="noopener">Visit site â†—</a></div>
+      <dl class="meta"><div><dt>Role</dt><dd>Product design</dd></div><div><dt>Type</dt><dd>Job platform</dd></div><div><dt>Focus</dt><dd>Landing, AI features</dd></div></dl>
+      <p><b>Problem.</b> Job seekers fill the same forms again and again and hear nothing back after a rejection.</p>
+      <p><b>What I did.</b> Designed a product that takes your details once and applies for you, with AI suggestions for your profile and feedback after rejections, presented in a calm bento grid.</p>
+      <p><b>Result.</b> A clear, trustworthy landing page built for everyday users, not recruiters.</p>
+    </article>
   </section>
 
   <section class="row" id="about">
     <h2>About</h2>
-    <p class="lede">Based in Kigali, Rwanda. I design identities, interfaces and the systems that hold them together — and I build them too.</p>
+    <p class="lede">I'm based in Kigali. I lead Tech &amp; Systems at a multi-company group, where I built an ERP that runs four branches, and I studied Software Engineering at ALU. I design the brand, then I build the product myself.</p>
   </section>
 
-  <footer class="row foot" id="writing">
-    <span>© 2026 Thierry Gusenga</span>
-    <a href="mailto:gusenga.thierry@tekaccess.rw">Email</a>
+  <footer class="row foot">
+    <span>Â© 2026 Thierry Gusenga</span>
+    <a href="mailto:gusenga.thierry@tekaccess.rw">gusenga.thierry@tekaccess.rw</a>
   </footer>
 </main>
+<script>
+// cycle the role word in the hero; static under reduced motion
+(() => {
+  const roles = [['a', 'developer'], ['a', 'designer'], ['an', 'editor'], ['a', 'builder']];
+  const el = document.querySelector('.role');
+  if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let i = 0;
+  setInterval(() => {
+    el.classList.add('out');
+    setTimeout(() => {
+      const [art, word] = roles[i = (i + 1) % roles.length];
+      el.innerHTML = `${art} <em>${word}</em>`;
+      el.classList.remove('out');
+    }, 280);
+  }, 2400);
+})();
+</script>
 </body>
 </html>
